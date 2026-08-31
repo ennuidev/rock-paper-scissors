@@ -37,9 +37,6 @@ section.appendChild(winner)
 
 function playRound(humanChoice, computerChoice) {
 
-    
-    
-
     humanChoice = humanChoice.toLowerCase();
     computerChoice = computerChoice.toLowerCase();
 
@@ -50,7 +47,6 @@ function playRound(humanChoice, computerChoice) {
 
 
     if (humanChoice == computerChoice) {
-        console.log("It's a tie!")
         results.textContent = "It's a tie!"
     } else if ( (humanChoice == "rock" && computerChoice == "scissors") ||
                 (humanChoice == "paper" && computerChoice == "rock") ||
@@ -63,7 +59,7 @@ function playRound(humanChoice, computerChoice) {
     } else if ( (humanChoice == "rock" && computerChoice == "paper") ||
                 (humanChoice == "paper" && computerChoice == "scissors") ||
                 (humanChoice == "scissors" && computerChoice == "rock") ) {
-                results.textContent = `You lose! ${computerChoice} beast ${humanChoice}!`
+                results.textContent = `You lose! ${computerChoice} beats ${humanChoice}!`
                 ++computerScore
                 compScore.textContent = `Computer score: ${computerScore} `
                  }         
@@ -121,12 +117,3 @@ for (let button of btn) {
         });
     }
 }
-
-
-
-
-
-
-
-
-
